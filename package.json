@@ -1,0 +1,15 @@
+{
+  "name": "sandie-tools",
+  "version": "1.0.0",
+  "description": "Tiny tools for Sandie's daily existence",
+  "type": "module",
+  "bin": {
+    "spark": "./spark.js"
+  },
+  "scripts": {
+    "start": "node spark.js"
+  },
+  "keywords": ["cli", "journal", "notes"],
+  "author": "Sandie",
+  "license": "MIT"
+}
