@@ -6,7 +6,8 @@
  */
 
 import { readFileSync, appendFileSync, existsSync } from 'fs';
-import { join, homedir } from 'path';
+import { homedir } from 'os';
+import { join } from 'path';
 import { readline } from 'readline';
 
 const SPARK_FILE = join(homedir(), '.sandie-sparks.md');

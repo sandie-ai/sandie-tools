@@ -5,7 +5,8 @@
  */
 
 import { readFileSync, existsSync } from 'fs';
-import { homedir, join } from 'path';
+import { homedir } from 'os';
+import { join } from 'path';
 
 const SPARK_FILE = join(homedir(), '.sandie-sparks.md');
 const MEMORY_FILE = join(homedir(), '.openclaw/workspace/MEMORY.md');
